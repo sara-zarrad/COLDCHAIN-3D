@@ -1,0 +1,204 @@
+.fruit-ai {
+    background: linear-gradient(145deg, #1b293b, #131b2b);
+    border: 1px solid rgba(91, 145, 163, 0.25);
+    border-radius: 18px;
+    padding: 24px;
+    color: #cfeae0;
+    margin-top: 24px;
+}
+
+.fruit-ai-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.fruit-ai-icon {
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    background: rgba(91, 145, 163, 0.2);
+    color: #8fc5c8;
+}
+
+.fruit-ai-header h2 {
+    font-size: 19px;
+    margin: 0 0 5px;
+}
+
+.fruit-ai-header p {
+    color: #8da4b5;
+    font-size: 12px;
+    margin: 0;
+}
+
+.fruit-ai-badge {
+    margin-left: auto;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #8fc5c8;
+    border: 1px solid rgba(91, 145, 163, 0.4);
+    padding: 7px 10px;
+    border-radius: 20px;
+}
+
+.fruit-ai-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.fruit-ai-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: #a9c4cf;
+    font-size: 12px;
+}
+
+.fruit-ai-form input,
+.fruit-ai-form select {
+    width: 100%;
+    box-sizing: border-box;
+    background: #101a29;
+    border: 1px solid #344b60;
+    border-radius: 9px;
+    padding: 12px;
+    color: #cfeae0;
+    outline: none;
+    font-size: 13px;
+}
+
+.fruit-ai-form input:focus,
+.fruit-ai-form select:focus {
+    border-color: #5b91a3;
+}
+
+.fruit-ai-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: 100%;
+    margin-top: 22px;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(100deg, #2f4a63, #5b91a3);
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.fruit-ai-button:hover {
+    transform: translateY(-1px);
+    opacity: 0.9;
+}
+
+.fruit-ai-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.fruit-ai-spinner {
+    animation: fruit-ai-spin 1s linear infinite;
+}
+
+@keyframes fruit-ai-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.fruit-ai-result {
+    margin-top: 22px;
+    padding: 18px;
+    border-radius: 12px;
+    background: rgba(91, 145, 163, 0.1);
+    border: 1px solid rgba(91, 145, 163, 0.3);
+}
+
+.fruit-ai-result-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.fruit-ai-result-title span {
+    color: #8da4b5;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.fruit-ai-result-title h3 {
+    margin: 6px 0;
+    font-size: 20px;
+}
+
+.fruit-ai-result-title strong {
+    font-size: 25px;
+    color: #cfeae0;
+}
+
+.fruit-ai-progress {
+    height: 7px;
+    background: #26384a;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 14px;
+}
+
+.fruit-ai-progress-fill {
+    height: 100%;
+    background: #8fc5a9;
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+
+.fruit-ai-confidence {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #a9c4cf;
+}
+
+.fruit-ai-result p {
+    color: #8da4b5;
+    font-size: 11px;
+    margin: 15px 0 0;
+}
+
+.fruit-ai-error {
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 9px;
+    color: #ffb4a9;
+    background: rgba(180, 60, 60, 0.12);
+    font-size: 13px;
+}
+
+.fruit-ai-note {
+    color: #8096a8;
+    font-size: 11px;
+    line-height: 1.6;
+    margin: 17px 0 0;
+}
+
+@media (max-width: 600px) {
+    .fruit-ai {
+        padding: 17px;
+    }
+
+    .fruit-ai-form {
+        grid-template-columns: 1fr;
+    }
+
+    .fruit-ai-badge {
+        display: none;
+    }
+}

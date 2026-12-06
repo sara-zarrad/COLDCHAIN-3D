@@ -1,0 +1,91 @@
+{
+    "source_file": "C:\\Users\\user\\Desktop\\COLDCHAIN-3D\\backend\\data\\raw\\Dataset.csv",
+    "original_rows": 10995,
+    "cleaned_rows": 8115,
+    "duplicate_rows_removed": 2880,
+    "missing_values_before_cleaning": {
+        "Fruit": 0,
+        "Temp": 0,
+        "Humid (%)": 0,
+        "Light (Fux)": 0,
+        "CO2 (pmm)": 0,
+        "Class": 0
+    },
+    "missing_values_after_cleaning": {
+        "Fruit": 0,
+        "Temp": 0,
+        "Humid (%)": 0,
+        "Light (Fux)": 0,
+        "CO2 (pmm)": 0,
+        "Class": 0
+    },
+    "columns": [
+        "Fruit",
+        "Temp",
+        "Humid (%)",
+        "Light (Fux)",
+        "CO2 (pmm)",
+        "Class"
+    ],
+    "features": [
+        "Fruit",
+        "Temp",
+        "Humid (%)",
+        "Light (Fux)",
+        "CO2 (pmm)"
+    ],
+    "target": "Class",
+    "class_distribution": {
+        "Good": 4569,
+        "Bad": 3546
+    },
+    "fruit_distribution": {
+        "Tomato": 2819,
+        "Orange": 2438,
+        "Pineapple": 1590,
+        "Banana": 1268
+    },
+    "conflicting_feature_combinations": 0,
+    "numerical_statistics": {
+        "Temp": {
+            "count": 8115.0,
+            "mean": 23.824,
+            "std": 1.274,
+            "min": 21.0,
+            "25%": 23.0,
+            "50%": 24.0,
+            "75%": 25.0,
+            "max": 27.0
+        },
+        "Humid (%)": {
+            "count": 8115.0,
+            "mean": 93.266,
+            "std": 3.236,
+            "min": 71.0,
+            "25%": 92.0,
+            "50%": 95.0,
+            "75%": 95.0,
+            "max": 95.0
+        },
+        "Light (Fux)": {
+            "count": 8115.0,
+            "mean": 22.87,
+            "std": 43.314,
+            "min": 4.221,
+            "25%": 9.644,
+            "50%": 12.836,
+            "75%": 15.506,
+            "max": 268.448
+        },
+        "CO2 (pmm)": {
+            "count": 8115.0,
+            "mean": 325.69,
+            "std": 59.752,
+            "min": 20.0,
+            "25%": 294.0,
+            "50%": 331.0,
+            "75%": 367.0,
+            "max": 478.0
+        }
+    }
+}

@@ -1,0 +1,85 @@
+{
+    "version": 1,
+    "author": "COLDCHAIN-3D",
+    "editor": "wokwi",
+    "parts": [
+        {
+            "type": "wokwi-esp32-devkit-v1",
+            "id": "esp",
+            "top": 0,
+            "left": 0,
+            "attrs": {}
+        },
+        {
+            "type": "wokwi-ds18b20",
+            "id": "temp1",
+            "top": -20,
+            "left": 300,
+            "attrs": {
+                "temperature": "5.2"
+            }
+        },
+        {
+            "type": "wokwi-resistor",
+            "id": "r1",
+            "top": 120,
+            "left": 200,
+            "attrs": {
+                "value": "4700"
+            }
+        },
+        {
+            "type": "wokwi-buzzer",
+            "id": "buzzer1",
+            "top": 180,
+            "left": 300,
+            "attrs": {
+                "volume": "0.5"
+            }
+        }
+    ],
+    "connections": [
+        [
+            "esp:D4",
+            "temp1:DQ",
+            "green",
+            []
+        ],
+        [
+            "esp:3V3",
+            "temp1:VCC",
+            "red",
+            []
+        ],
+        [
+            "esp:GND.1",
+            "temp1:GND",
+            "black",
+            []
+        ],
+        [
+            "esp:3V3",
+            "r1:1",
+            "red",
+            []
+        ],
+        [
+            "r1:2",
+            "temp1:DQ",
+            "green",
+            []
+        ],
+        [
+            "esp:D18",
+            "buzzer1:2",
+            "blue",
+            []
+        ],
+        [
+            "esp:GND.2",
+            "buzzer1:1",
+            "black",
+            []
+        ]
+    ]
+}

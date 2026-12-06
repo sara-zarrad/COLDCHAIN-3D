@@ -1,0 +1,24 @@
+@"
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
+.vscode/
+*.log
+*serviceAccount*.json
+firebase-adminsdk*.json
+*.pem
+*.key
+"@ | Set-Content .gitignore
+# PlatformIO generated files
+.pio/
+**/.pio/
+

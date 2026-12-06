@@ -1,0 +1,63 @@
+{
+    "model": "RandomForestClassifier",
+    "dataset": "C:\\Users\\user\\Desktop\\COLDCHAIN-3D\\backend\\data\\processed\\Dataset_cleaned.csv",
+    "original_dataset_rows": 10995,
+    "cleaned_dataset_rows": 8115,
+    "training_rows": 6492,
+    "testing_rows": 1623,
+    "features": [
+        "Fruit",
+        "Temp",
+        "Humid (%)",
+        "Light (Fux)",
+        "CO2 (pmm)"
+    ],
+    "target": "Class",
+    "classes": [
+        "Bad",
+        "Good"
+    ],
+    "accuracy": 0.9981515711645101,
+    "classification_report": {
+        "Bad": {
+            "precision": 0.9971830985915493,
+            "recall": 0.998589562764457,
+            "f1-score": 0.9978858350951374,
+            "support": 709.0
+        },
+        "Good": {
+            "precision": 0.9989047097480832,
+            "recall": 0.9978118161925602,
+            "f1-score": 0.9983579638752053,
+            "support": 914.0
+        },
+        "accuracy": 0.9981515711645101,
+        "macro avg": {
+            "precision": 0.9980439041698163,
+            "recall": 0.9982006894785086,
+            "f1-score": 0.9981218994851713,
+            "support": 1623.0
+        },
+        "weighted avg": {
+            "precision": 0.9981526319230785,
+            "recall": 0.9981515711645101,
+            "f1-score": 0.9981517166139187,
+            "support": 1623.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            708,
+            1
+        ],
+        [
+            2,
+            912
+        ]
+    ],
+    "confusion_matrix_labels": [
+        "Bad",
+        "Good"
+    ],
+    "random_state": 42
+}
